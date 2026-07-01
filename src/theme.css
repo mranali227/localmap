@@ -1,0 +1,7 @@
+body {
+  background-color: #f7fdf9;
+  font-family: "Inter", sans-serif;
+}
+button {
+  transition: all 0.2s ease-in-out;
+}
